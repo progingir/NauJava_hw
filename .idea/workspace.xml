@@ -5,9 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="1a02606e-c77f-4e3a-b076-27220036cf11" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/java/nau/study/Employee.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/nau/study/Task3.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/nau/study/Task4.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -37,13 +35,14 @@
     "Application.Task1.executor": "Run",
     "Application.Task2.executor": "Run",
     "Application.Task3.executor": "Run",
+    "Application.Task4.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "git-widget-placeholder": "hw2",
     "kotlin-language-version-configured": "true",
     "onboarding.tips.debug.path": "C:/Users/lb200/IdeaProjects/NauJava_hw/src/main/java/nau/study/Main.java"
   }
 }]]></component>
-  <component name="RunManager" selected="Application.Task3">
+  <component name="RunManager" selected="Application.Task4">
     <configuration name="Task1" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="nau.study.Task1" />
       <module name="NauJava_hw" />
@@ -83,8 +82,22 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="Task4" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="nau.study.Task4" />
+      <module name="NauJava_hw" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="nau.study.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.Task4" />
         <item itemvalue="Application.Task3" />
         <item itemvalue="Application.Task2" />
         <item itemvalue="Application.Task1" />
